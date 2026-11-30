@@ -62,6 +62,7 @@ task from scratch (using the cartpole task as the example).
 | `Mjlab-MixedGaits-Flat-Pupper-v3` / `-Bumpy-` | Per-command reference switching with a separate fast branch above 0.5 m/s. What plays in the fast branch is up to you — see the optional reference lab. |
 | `Mjlab-Mystery-Flat-Pupper-v3` / `-Bumpy-` | ??? |
 | `Mjlab-SpiderWalk-Flat-Pupper-v3` | Walking in the spider stance (torso 1 cm up, legs splayed): velocity tracking plus the `spider` reference gait, a trot in place. The walking half of lab 6's spider trick. |
+| `Mjlab-Handstand-Flat-Pupper-v3` | Balance and walk on the two front legs, hind legs folded up (starts in the handstand). Designed weights ship as defaults; train it with `notebooks/CS123_Pupper_Handstand.ipynb`. |
 | `Mjlab-Tracking-Flat-Pupper-v3` | Tricks: tracks one reference motion (root pose + joints, BeyondMimic-style) with no velocity command. Design motions and replay them in sim first; see `src/mjlab/tasks/tracking/config/pupper/README.md`. |
 
 **The lift gait is yours**: only the trot reference ships
